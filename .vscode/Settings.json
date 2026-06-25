@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "C:/Users/hp/Desktopjavafx-sdk-26.0.1/javafx-sdk-26.0.1/lib/*.jar"
+    ]
+}
